@@ -10,10 +10,9 @@ forma. Cada segmento vale dos puntos. Cuando una figura se cierra, el área dent
 no puede utilizarse más (es decir ningún jugador puede unir puntos en el área interna).
 Dots es un juego multiplayer. Hay un servidor central que consiste en una aplicación en Java que escucha las
 conexiones entrantes por un Socket. Cada aplicación cliente se ejecuta en una computadora y se conecta por
-socket al servidor. Cuando el juego va a iniciar, el servidor recibe la petición del cliente y lo ingresa en una
-
-cola. En el momento que hayan dos o más jugadores, empieza el juego. Únicamente juegan dos jugadores a la
+socket al servidor. Cuando el juego va a iniciar, el servidor recibe la petición del cliente y lo ingresa en una cola. En el momento que hayan dos o más jugadores, empieza el juego. Únicamente juegan dos jugadores a la
 vez.
+
 El servidor lleva el control completo del juego. Los clientes únicamente grafican lo que el servidor les envían.
 Los clientes a su vez envían las acciones que realicen al servidor, el cual se encarga de mantener el estado del
 juego completo. Toda la comunicación entre cliente y servidor es en formato JSON.
