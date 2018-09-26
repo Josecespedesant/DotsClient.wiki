@@ -1,1 +1,1 @@
-![](https://imgur.com/a/LtQLuE6)
+![DotServer class diagram](https://imgur.com/a/LtQLuE6)
