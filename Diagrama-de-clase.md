@@ -1,1 +1,1 @@
-Aqui va la imagen
+![](https://imgur.com/a/LtQLuE6)
